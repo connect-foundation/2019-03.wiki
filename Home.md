@@ -8,3 +8,4 @@
   - [기획서](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%ED%9A%8D%EC%84%9C)
   - [Ground Rule](https://github.com/connect-foundation/2019-03/wiki/Ground-Rule)
   - [Convention](https://github.com/connect-foundation/2019-03/wiki/Convention)
+  - [화면 기획서](https://docs.google.com/presentation/d/1inCFyRZiyrIpU2VPt1H1YdxYhxtgn1AkjLCSwPhlxPY/edit)
