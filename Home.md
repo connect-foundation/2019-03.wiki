@@ -12,5 +12,14 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 
 ## 개발과정
 - [기술 스택](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
-- [회의록]
 - [Daily Scrum](https://github.com/connect-foundation/2019-03/wiki/Daily-Scrum)
+
+### 회의록
+| 회차 | 날짜 |
+| :--: | :--: |
+|  1   |      |
+|  2   |      |
+|  3   |      |
+|  4   |      |
+|  5   |      |
+|  6   |      |
