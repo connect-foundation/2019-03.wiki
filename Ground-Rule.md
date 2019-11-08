@@ -1,4 +1,4 @@
-# Youngstargram Ground Rule
+## Youngstargram Ground Rule
 
 - 지각하지 말자!
   - 지각하면, 지각비 3,000원
