@@ -6,7 +6,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [화면 기획서](https://drive.google.com/open?id=1inCFyRZiyrIpU2VPt1H1YdxYhxtgn1AkjLCSwPhlxPY)
 - [Feature List](https://drive.google.com/open?id=1Vci7uhjsb1MyEsuijchlGSiyBqdks-RbT19XOiWSN4U)
 
-## 문화
+## 규칙
 - [Ground Rule](https://github.com/connect-foundation/2019-03/wiki/Ground-Rule)
 - [Convention](https://github.com/connect-foundation/2019-03/wiki/Convention)
 
