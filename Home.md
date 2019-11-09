@@ -15,9 +15,3 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [기술 스택](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 - [Daily Scrum](https://github.com/connect-foundation/2019-03/wiki/Daily-Scrum)
 - [회의록](https://github.com/connect-foundation/2019-03/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
-
-## Member's Github
-- [김재현's github](https://github.com/JaeHyeonKim19)
-- [남정호's github](https://github.com/njh7799)
-- [전형진's github](https://github.com/Logqwerty)
-- [정소영's github](https://github.com/soyoungjeong)
