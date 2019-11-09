@@ -1,15 +1,18 @@
 # ✨Youngstargram
 Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 
-## 프로젝트
+## 기획
 - [프로젝트 기획서](https://drive.google.com/open?id=1QoYmBU0-gQuU2_Cc9vvkPrT9wjEi6VSiz-5WF3S423I)
+- [Mockup](https://www.figma.com/file/HV0N3aKygULebZGWBBSqEH/main)
 - [화면 기획서](https://drive.google.com/open?id=1inCFyRZiyrIpU2VPt1H1YdxYhxtgn1AkjLCSwPhlxPY)
 - [Feature List](https://drive.google.com/open?id=1Vci7uhjsb1MyEsuijchlGSiyBqdks-RbT19XOiWSN4U)
+<br>
 
 ## 규칙
 - [Ground Rule](https://github.com/connect-foundation/2019-03/wiki/Ground-Rule)
 - [Convention](https://github.com/connect-foundation/2019-03/wiki/Convention)
 - [branch 전략](https://github.com/connect-foundation/2019-03/wiki/git-flow)
+<br>
 
 ## 개발과정
 - [기술 스택](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
