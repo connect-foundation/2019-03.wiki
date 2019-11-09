@@ -26,7 +26,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 |5주차 (12-02 ~ 11-08)||||
 |6주차 (12-09 ~ 12-15)||||
 |7주차 (12-16 ~ 12-20)||||
-
+<br>
 
 ## 토의
 - [Daily Scrum](https://github.com/connect-foundation/2019-03/wiki/Daily-Scrum)
