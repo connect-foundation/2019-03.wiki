@@ -6,6 +6,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [Mockup](https://www.figma.com/file/HV0N3aKygULebZGWBBSqEH/main)
 - [화면 기획서](https://drive.google.com/open?id=1inCFyRZiyrIpU2VPt1H1YdxYhxtgn1AkjLCSwPhlxPY)
 - [Feature List](https://drive.google.com/open?id=1Vci7uhjsb1MyEsuijchlGSiyBqdks-RbT19XOiWSN4U)
+- [기술 스택](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
 <br>
 
 ## 규칙
@@ -14,7 +15,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [branch 전략](https://github.com/connect-foundation/2019-03/wiki/git-flow)
 <br>
 
-## 개발과정
-- [기술 스택](https://github.com/connect-foundation/2019-03/wiki/%EA%B8%B0%EC%88%A0-%EC%8A%A4%ED%83%9D)
+## 토의
 - [Daily Scrum](https://github.com/connect-foundation/2019-03/wiki/Daily-Scrum)
+- [To do](https://github.com/connect-foundation/2019-03/wiki/Todo)
 - [회의록](https://github.com/connect-foundation/2019-03/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
