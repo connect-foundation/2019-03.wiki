@@ -12,6 +12,6 @@
 
 - [Todo](https://github.com/connect-foundation/2019-03/wiki#todo)
 
-- [토의]
+- [토의](https://github.com/connect-foundation/2019-03/wiki#%ED%86%A0%EC%9D%98)
   - [Daily Scrum](https://github.com/connect-foundation/2019-03/wiki/Daily-Scrum)
   - [회의록](https://github.com/connect-foundation/2019-03/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
