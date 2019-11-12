@@ -57,14 +57,8 @@
 
 [react 참고 자료](https://github.com/react-boilerplate/react-boilerplate)
 ```bash
-│  .htaccess
-│  .nginx.conf
 │  app.js
-│  configureStore.js
-│  global-styles.js
-│  i18n.js
 │  index.html
-│  reducers.js
 │
 ├─components
 │  ├─A
