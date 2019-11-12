@@ -68,90 +68,32 @@
 │
 ├─components
 │  ├─A
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
+│  │  index.js
 │  │
 │  ├─Button
-│  │  │  A.js
-│  │  │  buttonStyles.js
-│  │  │  index.js
-│  │  │  StyledButton.js
-│  │  │  Wrapper.js
-│  │  │
-│  │  └─tests
-│  │          A.test.js
-│  │          index.test.js
-│  │          StyledButton.test.js
-│  │          Wrapper.test.js
-│  │
-│  ├─Footer
-│  │     index.js
-│  │     messages.js
-│  │     Wrapper.js
-│  │   
-│  │
-│  ├─H1
-│  │     index.js
-│  │
-│  ├─Header
-│  │     A.js
-│  │     Img.js
-│  │     index.js
-│  │     messages.js
-│  │     NavBar.js
-│  │   
+│  │  index.js
 │  │
 │  ├─Img
-│  │     index.js
-│  │   
 │  │
-│  ├─IssueIcon
-│  │     index.js
-│  │   
+│  │  index.js
 │  │
 │  ├─List
-│  │  │  index.js
-│  │  │  Ul.js
-│  │  │  Wrapper.js
-│  │  │
+│  │  index.js
 │  │
 │  ├─ListItem
-│  │  │  index.js
-│  │  │  Item.js
-│  │  │  Wrapper.js
-│  │  │
+│  │  index.js
 │
 ├─containers
 │  ├─App
-│  │  │  actions.js
-│  │  │  constants.js
-│  │  │  index.js
-│  │  │  reducer.js
-│  │  │  selectors.js
-│  │  │
-│  │
-│  ├─FeaturePage
-│  │  │  index.js
-│  │  │  List.js
-│  │  │  ListItem.js
-│  │  │  ListItemTitle.js
-│  │  │  Loadable.js
-│  │  │  messages.js
-│  │  │
-│  │
+│  │  index.js
+│  │   
 │  ├─HomePage
-│  │  │  actions.js
-│  │  │  index.js
+│  │  index.js
 │
 ├─images
 │      favicon.ico
 │      icon-512x512.png
 │
-├─translations
-│      de.json
-│      en.json
 │
 └─utils
        checkStore.js
