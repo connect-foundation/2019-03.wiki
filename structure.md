@@ -122,31 +122,6 @@
 │  │  │  Item.js
 │  │  │  Wrapper.js
 │  │  │
-│  │
-│  ├─LoadingIndicator
-│  │  │  Circle.js
-│  │  │  index.js
-│  │  │  Wrapper.js
-│  │  │
-│  │
-│  ├─ReposList
-│  │  │  index.js
-│  │  │
-│  │
-│  ├─Toggle
-│  │  │  index.js
-│  │  │  Select.js
-│  │  │
-│  │  └─tests
-│  │      │  index.test.js
-│  │      │  Select.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
-│  │
-│  └─ToggleOption
-│      │  index.js
-│      │
 │
 ├─containers
 │  ├─App
@@ -168,19 +143,7 @@
 │  │
 │  ├─HomePage
 │  │  │  actions.js
-│  │  │  AtPrefix.js
-│  │  │  CenteredSection.js
-│  │  │  constants.js
-│  │  │  Form.js
 │  │  │  index.js
-│  │  │  Input.js
-│  │  │  Loadable.js
-│  │  │  messages.js
-│  │  │  reducer.js
-│  │  │  saga.js
-│  │  │  Section.js
-│  │  │  selectors.js
-│  │  │
 │
 ├─images
 │      favicon.ico
