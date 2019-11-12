@@ -56,7 +56,7 @@ npm install --save-dev eslint-config-airbnb eslint eslint-plugin-jsx-a11y eslint
 2. config 설정
 `.eslintrc.js`
 
-```js
+
     module.exports = {
       extends: ['react-app', 'airbnb', 'airbnb/hooks', 'prettier'],
       plugins: ['react', 'jsx-a11y', 'import', 'prettier'],
@@ -66,7 +66,7 @@ npm install --save-dev eslint-config-airbnb eslint eslint-plugin-jsx-a11y eslint
     		'prettier/prettier': 'error',
       },
     };
-```
+
 `.prettier`
 
     {  
