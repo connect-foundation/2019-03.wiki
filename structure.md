@@ -11,7 +11,7 @@
 ├─api
 │  │  api.js
 │  │
-│  ├─controllers
+│  ├─services
 │  │
 │  ├─graphql
 │  │  │  index.js
