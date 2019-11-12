@@ -52,50 +52,5 @@
 ├─db
 │      .gitkeep
 │
-├─scripts
-│  │  index.js
-│  │
-│  ├─cmds
-│  │      clean.js
-│  │      version.js
-│  │
-│  ├─options
-│  │  │  index.js
-│  │  │
-│  │  └─version
-│  │          index.js
-│  │
-│  ├─tasks
-│  │  │  index.js
-│  │  │
-│  │  └─cleanProject
-│  │          index.js
-│  │
-│  └─templates
-│      └─cleanProject
-│          ├─api
-│          │  ├─controllers
-│          │  │      index.js
-│          │  │
-│          │  ├─graphql
-│          │  │  │  index.js
-│          │  │  │
-│          │  │  ├─mutations
-│          │  │  │      index.js
-│          │  │  │
-│          │  │  ├─queries
-│          │  │  │      index.js
-│          │  │  │
-│          │  │  └─types
-│          │  │          index.js
-│          │  │
-│          │  └─models
-│          │          index.js
-│          │
-│          └─config
-│              └─routes
-│                      privateRoutes.js
-│                      publicRoutes.js
-│
 └─test
 ```
