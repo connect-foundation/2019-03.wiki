@@ -181,56 +181,16 @@
 │  │  │  Section.js
 │  │  │  selectors.js
 │  │  │
-│  │
-│  ├─LanguageProvider
-│  │  │  actions.js
-│  │  │  constants.js
-│  │  │  index.js
-│  │  │  reducer.js
-│  │  │  selectors.js
-│  │  │
-│  │
-│  ├─LocaleToggle
-│  │  │  index.js
-│  │  │  messages.js
-│  │  │  Wrapper.js
-│  │  │
-│  │
-│  ├─NotFoundPage
-│  │  │  index.js
-│  │  │  Loadable.js
-│  │  │  messages.js
-│  │  │
-│  │
-│  └─RepoListItem
-│      │  index.js
-│      │  IssueIcon.js
-│      │  IssueLink.js
-│      │  RepoLink.js
-│      │  Wrapper.js
-│      │
 │
 ├─images
 │      favicon.ico
 │      icon-512x512.png
-│
-├─tests
-│      i18n.test.js
-│      store.test.js
 │
 ├─translations
 │      de.json
 │      en.json
 │
 └─utils
-    │  checkStore.js
-    │  constants.js
-    │  history.js
-    │  injectReducer.js
-    │  injectSaga.js
-    │  loadable.js
-    │  reducerInjectors.js
-    │  request.js
-    │  sagaInjectors.js
-    │
+       checkStore.js
+       constants.js
 ```
