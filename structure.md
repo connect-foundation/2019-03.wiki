@@ -1,4 +1,4 @@
-[api 서버 참고 자료](https://github.com/aichbauer/express-graphql-boilerplate)
+[api 참고 자료](https://github.com/aichbauer/express-graphql-boilerplate)
 
 ```bash
 │  .eslintrc
@@ -55,7 +55,7 @@
 └─test
 ```
 
-[react 서버 참고 자료](https://github.com/react-boilerplate/react-boilerplate)
+[react 참고 자료](https://github.com/react-boilerplate/react-boilerplate)
 ```bash
 │  .htaccess
 │  .nginx.conf
