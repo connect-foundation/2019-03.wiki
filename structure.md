@@ -59,6 +59,8 @@
 ```bash
 │  app.js
 │  index.html
+│  .eslintrc
+│  .gitignore
 │
 ├─components
 │  ├─A
