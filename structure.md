@@ -87,107 +87,51 @@
 │  │          Wrapper.test.js
 │  │
 │  ├─Footer
-│  │  │  index.js
-│  │  │  messages.js
-│  │  │  Wrapper.js
-│  │  │
-│  │  └─tests
-│  │      │  index.test.js
-│  │      │  Wrapper.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
+│  │     index.js
+│  │     messages.js
+│  │     Wrapper.js
+│  │   
 │  │
 │  ├─H1
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
-│  │
-│  ├─H2
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
-│  │
-│  ├─H3
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
+│  │     index.js
 │  │
 │  ├─Header
-│  │  │  A.js
-│  │  │  banner.jpg
-│  │  │  HeaderLink.js
-│  │  │  Img.js
-│  │  │  index.js
-│  │  │  messages.js
-│  │  │  NavBar.js
-│  │  │
-│  │  └─tests
-│  │      │  A.test.js
-│  │      │  Img.test.js
-│  │      │  index.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              A.test.js.snap
-│  │              Img.test.js.snap
-│  │              index.test.js.snap
+│  │     A.js
+│  │     Img.js
+│  │     index.js
+│  │     messages.js
+│  │     NavBar.js
+│  │   
 │  │
 │  ├─Img
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
+│  │     index.js
+│  │   
 │  │
 │  ├─IssueIcon
-│  │  │  index.js
-│  │  │
-│  │  └─tests
-│  │          index.test.js
+│  │     index.js
+│  │   
 │  │
 │  ├─List
 │  │  │  index.js
 │  │  │  Ul.js
 │  │  │  Wrapper.js
 │  │  │
-│  │  └─tests
-│  │          index.test.js
-│  │          Ul.test.js
-│  │          Wrapper.test.js
 │  │
 │  ├─ListItem
 │  │  │  index.js
 │  │  │  Item.js
 │  │  │  Wrapper.js
 │  │  │
-│  │  └─tests
-│  │          index.test.js
-│  │          Item.test.js
-│  │          Wrapper.test.js
 │  │
 │  ├─LoadingIndicator
 │  │  │  Circle.js
 │  │  │  index.js
 │  │  │  Wrapper.js
 │  │  │
-│  │  └─tests
-│  │      │  Circle.test.js
-│  │      │  index.test.js
-│  │      │  Wrapper.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
 │  │
 │  ├─ReposList
 │  │  │  index.js
 │  │  │
-│  │  └─tests
-│  │      │  index.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
 │  │
 │  ├─Toggle
 │  │  │  index.js
@@ -203,11 +147,6 @@
 │  └─ToggleOption
 │      │  index.js
 │      │
-│      └─tests
-│          │  index.test.js
-│          │
-│          └─__snapshots__
-│                  index.test.js.snap
 │
 ├─containers
 │  ├─App
@@ -217,14 +156,6 @@
 │  │  │  reducer.js
 │  │  │  selectors.js
 │  │  │
-│  │  └─tests
-│  │      │  actions.test.js
-│  │      │  index.test.js
-│  │      │  reducer.test.js
-│  │      │  selectors.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
 │  │
 │  ├─FeaturePage
 │  │  │  index.js
@@ -234,14 +165,6 @@
 │  │  │  Loadable.js
 │  │  │  messages.js
 │  │  │
-│  │  └─tests
-│  │      │  index.test.js
-│  │      │  List.test.js
-│  │      │  ListItem.test.js
-│  │      │  ListItemTitle.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
 │  │
 │  ├─HomePage
 │  │  │  actions.js
@@ -258,21 +181,6 @@
 │  │  │  Section.js
 │  │  │  selectors.js
 │  │  │
-│  │  └─tests
-│  │      │  actions.test.js
-│  │      │  AtPrefix.test.js
-│  │      │  CenteredSection.test.js
-│  │      │  Form.test.js
-│  │      │  index.test.js
-│  │      │  Input.test.js
-│  │      │  reducer.test.js
-│  │      │  saga.test.js
-│  │      │  Section.test.js
-│  │      │  selectors.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
-│  │              saga.test.js.snap
 │  │
 │  ├─LanguageProvider
 │  │  │  actions.js
@@ -281,31 +189,18 @@
 │  │  │  reducer.js
 │  │  │  selectors.js
 │  │  │
-│  │  └─tests
-│  │          actions.test.js
-│  │          index.test.js
-│  │          reducer.test.js
-│  │          selectors.test.js
 │  │
 │  ├─LocaleToggle
 │  │  │  index.js
 │  │  │  messages.js
 │  │  │  Wrapper.js
 │  │  │
-│  │  └─tests
-│  │      │  index.test.js
-│  │      │  Wrapper.test.js
-│  │      │
-│  │      └─__snapshots__
-│  │              index.test.js.snap
 │  │
 │  ├─NotFoundPage
 │  │  │  index.js
 │  │  │  Loadable.js
 │  │  │  messages.js
 │  │  │
-│  │  └─tests
-│  │          index.test.js
 │  │
 │  └─RepoListItem
 │      │  index.js
@@ -314,18 +209,6 @@
 │      │  RepoLink.js
 │      │  Wrapper.js
 │      │
-│      └─tests
-│          │  index.test.js
-│          │  IssueIcon.test.js
-│          │  IssueLink.test.js
-│          │  RepoLink.test.js
-│          │  Wrapper.test.js
-│          │
-│          └─__snapshots__
-│                  index.test.js.snap
-│                  IssueIcon.test.js.snap
-│                  IssueLink.test.js.snap
-│                  RepoLink.test.js.snap
 │
 ├─images
 │      favicon.ico
@@ -350,11 +233,4 @@
     │  request.js
     │  sagaInjectors.js
     │
-    └─tests
-            checkStore.test.js
-            injectReducer.test.js
-            injectSaga.test.js
-            reducerInjectors.test.js
-            request.test.js
-            sagaInjectors.test.js
 ```
