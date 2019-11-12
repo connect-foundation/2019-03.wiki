@@ -3,21 +3,15 @@
 ```bash
 │  .eslintrc
 │  .gitignore
-│  CODE_OF_CONDUCT.md
-│  CONTRIBUTING.md
-│  LICENSE
+│  .prettierrc
 │  package-lock.json
 │  package.json
 │  README.md
-│
-├─.vscode
-│      launch.json
 │
 ├─api
 │  │  api.js
 │  │
 │  ├─controllers
-│  │      AuthController.js
 │  │
 │  ├─graphql
 │  │  │  index.js
@@ -41,18 +35,10 @@
 │  │          NoteType.js
 │  │          UserType.js
 │  │
-│  ├─models
-│  │      index.js
-│  │      Note.js
-│  │      User.js
-│  │
-│  ├─policies
-│  │      auth.policy.js
-│  │
-│  └─services
-│          auth.service.js
-│          bcrypt.service.js
-│          db.service.js
+│  └─models
+│         index.js
+│         Note.js
+│         User.js
 │
 ├─config
 │  │  connection.js
@@ -112,19 +98,4 @@
 │                      publicRoutes.js
 │
 └─test
-    ├─controllers
-    │  ├─Auth
-    │  │      AuthController.test.js
-    │  │
-    │  ├─Note
-    │  │      NoteMutation.test.js
-    │  │      NoteQuery.test.js
-    │  │
-    │  └─User
-    │          UserMutation.test.js
-    │          UserQuery.test.js
-    │
-    └─helpers
-            getAccessToken.js
-            setup.js
 ```
