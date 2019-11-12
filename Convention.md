@@ -3,7 +3,7 @@
 ## Git Commit Rule
 
 ### Prefix 종류
-- [Feat] : 새로운 **기능** 추가
+- [Feat] : 새로운 기능 추가
 - [Refact] : 기능상의 변화는 없지만, 코드가 정리 되었을 때
 - [Fix] : 버그 수정
 - [Impv] : 성능의 개선
