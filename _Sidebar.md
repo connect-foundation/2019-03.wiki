@@ -17,13 +17,3 @@
   - [회의록](https://github.com/connect-foundation/2019-03/wiki/%ED%9A%8C%EC%9D%98%EB%A1%9D)
 
 - [기술공유](https://github.com/connect-foundation/2019-03/wiki#기술공유)
-  
-  -김재현
-    - Protected branch 설정(추후 업데이트 예정)
-    - Git flow(브랜치 전략에 작성 예정)
-
-  - 남정호
-
-  - 전형진
-
-  - 정소영
