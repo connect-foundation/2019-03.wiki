@@ -44,5 +44,6 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
   - Protected branch 설정(추후 업데이트 예정)
   - Git flow(브랜치 전략에 작성 예정)
 ### 남정호
+  - [Git 명령어 정리](https://github.com/njh7799/TIL/blob/master/git/git%20command.md)
 ### 전형진
 ### 정소영
