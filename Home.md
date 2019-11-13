@@ -40,3 +40,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [회고](https://github.com/connect-foundation/2019-03/wiki/회고)
 
 ## 기술공유
+### 김재현
+### 남정호
+### 전형진
+### 정소영
