@@ -21,12 +21,12 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [branch 전략](https://github.com/connect-foundation/2019-03/wiki/git-flow)
 <br>
 
-## Todo
+## Sprint
 
 |        n 주차         |링크|
 |---------------------|--|
 |1주차 (11-04 ~ 11-10)||
-|2주차 (11-11 ~ 11-17)|[🚀](https://github.com/connect-foundation/2019-03/wiki/2%EC%A3%BC%EC%B0%A8-todo)|
+|2주차 (11-11 ~ 11-17)|[🚀](https://github.com/connect-foundation/2019-03/wiki/2%EC%A3%BC%EC%B0%A8-sprint)|
 |3주차 (11-18 ~ 11-14)||
 |4주차 (11-25 ~ 12-01)||
 |5주차 (12-02 ~ 11-08)||
