@@ -106,6 +106,53 @@
 [base repository:***][base:develop] <= [head repository:****][base:feat-make_new_feature]
 ```
 
-
-
 이것이 위 세 레퍼런스를 종합적으로 정리한 것이다.
+
+### 우리 팀은 어떻게 했나
+
+필자가 참여한 [팀](https://github.com/connect-foundation/2019-03)은 여러 시행 착오 끝에 위의 과정을 약간 변형 시키기로 하였다. 위의 방식을 그대로 진행하면, feature를 만드는 작업을 할 때에, 내가 과거에 만들었던 컴포넌트가 merge 되지 않으면, 다음 작업에서 사용할 수가 없는 문제가 있다. 따라서 작업 속도에 유의미한 부정적 영향을 미친다는 결론에 이르러 방식을 변경하였다.
+
+## Flow - 변형
+
+1. 브랜치 최신화를 위하여 develop 브랜치를 최신의 상태로 만든다.
+
+```bash
+[develop] git pull --rebase upstream develop
+# upstream repo에 있는 develop 브랜치를 pull 한다.
+# develop에 직접 커밋을 한 경우를 제외하고는 --rebase 명령어를 빼도 무방하다.
+```
+
+2. 작업 브랜치를 생성한다.
+
+```bash
+[아무 브랜치] git checkout -b feat-make_new_feature develop
+# develop 브랜치에서 feat-make_new_feature 브랜치를 생성하고 체크 아웃하는 명령어.
+```
+
+3. 작업을 한다.
+4. 작업 브랜치를 최신화 시킨다.
+
+```bash
+[feat-make_new_feature] git pull --rebase upstream develop
+# 내가 PR 을 날리기 전에, upstream의 develop이 업데이트 되었을 가능성이 높기 때문에, rebase를 먼저 해준다.
+```
+
+5. 작업 브랜치를 develop 브랜치에 merge 한다.
+
+```bash
+[feat-make_new_feature] git checkout develop
+[develop] git merge feat-make_new_feature
+[develop] git branch -d feat-make_new_feature
+```
+
+5. develop 브랜치를 *origin* 에 push 한다.
+
+```bash
+[develop] git push origin develop
+```
+
+6. github 상에서 PR을 보낸다.
+
+```bash
+[base repository:***][base:develop] <= [head repository:****][base:develop]
+```
