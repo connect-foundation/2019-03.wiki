@@ -1,3 +1,27 @@
+## Work Flow의 종류
+
+대표적으로 Git-Flow, GitHub flow, GitLab flow 가 있다.
+
+### 비교
+
+-  https://ujuc.github.io/2015/12/16/git-flow-github-flow-gitlab-flow/ 
+
+### Git-flow
+
+- https://nvie.com/posts/a-successful-git-branching-model/
+- https://danielkummer.github.io/git-flow-cheatsheet/index.ko_KR.html
+- http://woowabros.github.io/experience/2017/10/30/baemin-mobile-git-branch-strategy.html
+- https://www.atlassian.com/git/tutorials/comparing-workflows/gitflow-workflow
+
+### GitHub flow
+
+- https://guides.github.com/introduction/flow/ 
+
+### GitLab flow
+
+-  https://about.gitlab.com/blog/2014/09/29/gitlab-flow
+
+
 
 ## Git flow에서 브랜치의 종류, 브랜치의 역할, 브랜치 사용법 정리
 
