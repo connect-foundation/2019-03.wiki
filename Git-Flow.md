@@ -43,3 +43,45 @@
 
             그림 중 후자의 경우 깃 히스토리에서 어떤 커밋 객체가 피쳐를 구현했는지 볼 수 없다. - 전자의 경우 쉽게 알아볼 수 있는 반면에 후자는 기능을 되돌리고자 했을 때 모든 로그 메세지를 읽어야한다. 전자의 경우 쓸데없는 커밋 객체를 생성하겠지만 그로인해 얻는 것이 더 크다.
 
+
+
+## Flow
+
+1. 브랜치 최신화를 위하여 develop 브랜치를 최신의 상태로 만든다.
+
+```bash
+[develop] git pull --rebase upstream develop
+# upstream repo에 있는 develop 브랜치를 pull 한다.
+# develop에 직접 커밋을 한 경우를 제외하고는 --rebase 명령어를 빼도 무방하다.
+```
+
+2. 작업 브랜치를 생성한다.
+
+```bash
+[아무 브랜치] git checkout -b feat-make_new_feature develop
+# develop 브랜치에서 feat-make_new_feature 브랜치를 생성하고 체크 아웃하는 명령어.
+```
+
+3. 작업을 한다.
+4. 작업 브랜치를 최신화 시킨다.
+
+```bash
+[feat-make_new_feature] git pull --rebase upstream develop
+# 내가 PR 을 날리기 전에, upstream의 develop이 업데이트 되었을 가능성이 높기 때문에, rebase를 먼저 해준다.
+```
+
+5. 작업 브랜치를 *origin* 에 push 한다.
+
+```bash
+[feat-make_new_feature] git push origin feat-make_new_feature
+```
+
+6. github 상에서 PR을 보낸다.
+
+```bash
+[base repository:***][base:develop] <= [head repository:****][base:feat-make_new_feature]
+```
+
+
+
+이것이 위 세 레퍼런스를 종합적으로 정리한 것이다.
