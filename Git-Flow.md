@@ -20,7 +20,13 @@
 
 ![image](https://user-images.githubusercontent.com/40619551/68527668-dbd78380-032c-11ea-9903-4422cc19b0e6.png)
 
-- 
+### Youngstargram 브랜치 전략
+
+- local의 develop 브랜치에서 feature 브랜치를 새로 만든다.
+- feature 브랜치에서 기능 구현을 완료하면 local의 develop 브랜치로 `--no-ff`옵션으로 merge한다.
+- local의 develop 브랜치에서 origin의 develop 브랜치로 push한다.
+- origin:develop에서 upstream:develop로 PR을 보낸다.
+- 다시 local의 develop 브랜치에서 새로 feature 브랜치를 만들어 작업을 진행한다.
 
 깃 워크플로우 정리
 
