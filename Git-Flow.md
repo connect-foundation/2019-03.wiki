@@ -28,6 +28,8 @@
 - origin:develop에서 upstream:develop로 PR을 보낸다.
 - 다시 local의 develop 브랜치에서 새로 feature 브랜치를 만들어 작업을 진행한다.
 
+---
+
 깃 워크플로우 정리
 
 - 메인 브랜치들
