@@ -10,16 +10,16 @@
 MultipleComponentsOneStyleFile
   |-- Button.js
   |-- Header.js
-  |-- Wrapper.js
+  |-- Wrapper.js # Wrapper.js 보다 명확한 이름을 사용하도록 한다.
   |-- styles.js
   |-- index.js
 ```
 에서 Button.js, Header.js, Wrapper.js 를 styles.js에서 묶는다. index.js는 styles.js 만 import 하여 styled component를 적용한다.
-
+  
 ### 하위 컴포넌트 관리
 
 특정 컴포넌트(A)에만 사용되는 하위 컴포넌트(B)는 A의 하위 디렉토리에 넣는다.
-
+  
 ### containers, components 디렉토리
 
 - components 디렉토리에는 다른 컴포넌트 혹은 여러 containers에서 2번 이상 사용되는 컴포넌트를 넣는다. 
