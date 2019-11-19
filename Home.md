@@ -15,9 +15,10 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 - [디렉토리 구조](https://github.com/connect-foundation/2019-03/wiki/structure)
 <br>
 
-## 규칙
+## 규칙(Convention)
 - [Ground Rule](https://github.com/connect-foundation/2019-03/wiki/Ground-Rule)
 - [Convention](https://github.com/connect-foundation/2019-03/wiki/Convention)
+- [commit 전략](https://github.com/connect-foundation/2019-03/wiki/commit-rule)
 - [branch 전략](https://github.com/connect-foundation/2019-03/wiki/git-flow)
 - [디렉토리 구조](https://github.com/connect-foundation/2019-03/wiki/directory-structure)
 <br>
