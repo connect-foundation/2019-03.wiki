@@ -13,6 +13,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 ## 개발
 - [eslint & prettier 설정](https://github.com/connect-foundation/2019-03/wiki/Eslint-Prettier)
 - [디렉토리 구조](https://github.com/connect-foundation/2019-03/wiki/structure)
+- [Object storage 적용](https://github.com/connect-foundation/2019-03/wiki/Object-Storage)
 <br>
 
 ## 규칙(Convention)
