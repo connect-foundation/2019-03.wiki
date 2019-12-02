@@ -7,8 +7,12 @@
 3. [ ] 공식 Server
 
 
-[공식](https://www.apollographql.com/docs/react/)
-[Howto](https://www.howtographql.com/)
+Link
+- [공식](https://www.apollographql.com/docs/react/)
+- [Howto](https://www.howtographql.com/)
+
+## 개인
+
 ### 전형진
 
 ### 김재현
