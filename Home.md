@@ -33,7 +33,7 @@ Youngstargram은 젊음, 낭만, 청춘을 공유하는 SNS 서비스입니다.
 |3주차 (11-18 ~ 11-14)|[🚀](https://github.com/connect-foundation/2019-03/wiki/3%EC%A3%BC%EC%B0%A8-sprint)|
 |4주차 (11-25 ~ 12-01)|[🚀](https://github.com/connect-foundation/2019-03/wiki/4%EC%A3%BC%EC%B0%A8-sprint)|
 |5주차 (12-02 ~ 11-08)|[🚀](https://github.com/connect-foundation/2019-03/wiki/5%EC%A3%BC%EC%B0%A8-sprint)|
-|6주차 (12-09 ~ 12-15)||
+|6주차 (12-09 ~ 12-15)|[🚀](https://github.com/connect-foundation/2019-03/wiki/6%EC%A3%BC%EC%B0%A8-sprint)|
 |7주차 (12-16 ~ 12-20)||
 <br>
 
