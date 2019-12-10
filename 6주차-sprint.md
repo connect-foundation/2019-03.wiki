@@ -1,14 +1,23 @@
 ## Sprint
 
 ### 정소영  
-- 검색기능 Impv
-    - full search text 도입
-- 새게시물 페이지 UI 변경
-    - input file custom
-    - button custom
+- 예외처리 페이지
+    - 400대랑 500대
+- 알람 기능 bug해결
+    - 팔로우 버튼 넣기
+    - 게시글 이동 링크 수정
+- 새게시물 페이지 
+    - UI 변경
+        - input file custom
+        - button custom
+    - Bug
+        - image format만 보내지도록
+        - 글자수 제한
+[option]
 - 개발자페이지 main 구현
     - 등록한 app에 대해 clientId와 Secret 확인할 수 있도록
-
+- 검색기능 Impv
+    - full search text 도입
 
 ### 남정호  
 - 상세 페이지 리팩토링
