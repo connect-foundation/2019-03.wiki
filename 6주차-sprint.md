@@ -13,6 +13,7 @@
     - Bug
         - image format만 보내지도록
         - 글자수 제한  
+
 [option]
 - 개발자페이지 main 구현
     - 등록한 app에 대해 clientId와 Secret 확인할 수 있도록
