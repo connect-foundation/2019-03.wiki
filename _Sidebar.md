@@ -1,4 +1,4 @@
-- [홈](https://github.com/connect-foundation/2019-03/wiki#%EA%B8%B0%ED%9A%8D)
+- [홈](https://github.com/connect-foundation/2019-03/wiki)
 - [기획](https://github.com/connect-foundation/2019-03/wiki#%EA%B8%B0%ED%9A%8D)
   - [프로젝트 기획서](https://drive.google.com/open?id=1QoYmBU0-gQuU2_Cc9vvkPrT9wjEi6VSiz-5WF3S423I)
   - [Mockup](https://www.figma.com/file/HV0N3aKygULebZGWBBSqEH/main)
