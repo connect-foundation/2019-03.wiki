@@ -2,9 +2,12 @@
 
 출처: https://nuli.navercorp.com/data/convention/NHN_Coding_Conventions_for_Markup_Languages.pdf
 
+
+```sh
 /* Layout */
 /* Box */
 /* Background */
 /* Font */
 /* Property */
 /* Other */
+```
